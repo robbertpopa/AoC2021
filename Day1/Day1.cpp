@@ -3,6 +3,11 @@
 
 using namespace std;
 
+void print_answer()
+{
+    
+}
+
 int main(){
     long long ans = 0;
     int curr, prev;
